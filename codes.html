@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Management</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, #0f172a, #1e3a8a, #2563eb, #38bdf8);
+        background-size: 400% 400%;
+        animation: gradient 12s ease infinite;
+      }
+
+      @keyframes gradient {
+        0% {
+          background-position: 0% 50%;
+        }
+
+        50% {
+          background-position: 100% 50%;
+        }
+
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      main {
+        width: min(100% - 2rem, 700px);
+        margin: 40px auto;
+      }
+
+      h1 {
+        text-align: center;
+        color: white;
+      }
+
+      form {
+        display: grid;
+        gap: 15px;
+        background: rgb(61, 4, 60);
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      input,
+      select,
+      button {
+        padding: 12px;
+        font-size: 16px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+      }
+
+      button {
+        border: none;
+        background: #da0b5a;
+        color: white;
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.3s;
+      }
+
+      button:hover {
+        background: #b00849;
+      }
+
+      #message {
+        color: green;
+        font-weight: bold;
+      }
+
+      #preview {
+        margin-top: 30px;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .product {
+        padding: 10px;
+        border-bottom: 1px solid #ddd;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Product Management</h1>
+
+      <form id="productForm">
+        <input id="name" type="text" placeholder="Product Name" required />
+
+        <input id="price" type="number" placeholder="Price" required />
+
+        <input id="stock" type="number" placeholder="Stock" required />
+
+        <input id="sold" type="number" placeholder="Sold" required />
+
+        <select id="available">
+          <option value="true">Available</option>
+
+          <option value="false">Not Available</option>
+        </select>
+
+        <button type="submit">Add Product</button>
+
+        <p id="message"></p>
+      </form>
+
+      <section id="preview">
+        <h2>Products</h2>
+
+        <div id="products"></div>
+
+        <h3 id="total"></h3>
+      </section>
+    </main>
+
+    <script src="codes NtI.js"></script>
+  </body>
+</html>
